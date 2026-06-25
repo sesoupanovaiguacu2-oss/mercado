@@ -1,0 +1,6 @@
+{
+  "name": "Supermercado Virtual",
+  "description": "Um cenário interativo de supermercado onde você pode explorar prateleiras, selecionar produtos, gerenciar seu carrinho e simular finalização de compras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
